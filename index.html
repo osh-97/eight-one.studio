@@ -166,6 +166,15 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       padding: 24px;
     }
     .landing { width: 100%; max-width: 500px; }
+
+    /* Fade the logo and text in together, over the existing black background. */
+    @media (prefers-reduced-motion: no-preference) {
+      .landing { animation: landing-fade-in 1s ease-out both; }
+      @keyframes landing-fade-in {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+    }
     .brand {
       display: block;
       width: 100%;
@@ -218,7 +227,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       </svg>
       <p>Our energy operates on its own frequency.&nbsp;Oscillating in the realm between the everyday urban&nbsp;and the resourceful nomad. Versatility is in our DNA. Interweaving the minimal with the purposeful to create techwear that radiates ultra-functionality and broadcasts raw wave femininity. Refined for high impact. Comfortable in all conditions. We call this energy eight-one. <span lang="nb">Fortsett fremover.</span></p>
       <footer>
-        <p class="copyright">eight-one.studio © 2022&nbsp;8.1 Oslo, Norway. All rights reserved.</p>
+        <p class="copyright">eight-one.studio <span style="font-family: Helvetica, sans-serif;">©</span> 2022&nbsp;8.1 Oslo, Norway. All rights reserved.</p>
         <p class="contact">Founder /&nbsp;Designer&nbsp;: <span class="email">anine.hovda@eight-one.studio</span><br>Art Direction&nbsp;: <span class="email">osh@eight-one.studio</span></p>
         <p class="signoff">8.1</p>
       </footer>
