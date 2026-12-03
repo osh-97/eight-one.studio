@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eight-one.studio/sitemap.xml
